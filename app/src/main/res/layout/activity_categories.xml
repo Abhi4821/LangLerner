@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/lightBlue"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:padding="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:text="Categories" android:textSize="22sp" android:layout_marginBottom="12dp"/>
+        <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Vocabulary" />
+        <Button android:layout_marginTop="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Phrases" />
+        <Button android:layout_marginTop="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Grammar" />
+    </LinearLayout>
+</ScrollView>

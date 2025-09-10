@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LangLerner</string>
+    <string name="welcome">Welcome! Choose an option below</string>
+</resources>
